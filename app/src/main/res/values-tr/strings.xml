@@ -672,4 +672,6 @@
     <string name="config_default_title">Varsayılan ayarları geri yükle</string>
     <string name="app_config_default_msg">Tüm uygulama ayarları (dil, birimler, grafik renkleri, bağlantı, sesli duyurular, harita) varsayılan değerleriyle değiştirilecek. Yalnızca Kaydet\'e basıldığında saklanır. Devam edilsin mi?</string>
     <string name="config_default_confirm">Geri yükle</string>
+    <string name="map_view_satellite">Uydu</string>
+    <string name="map_view_plan">Harita</string>
 </resources>

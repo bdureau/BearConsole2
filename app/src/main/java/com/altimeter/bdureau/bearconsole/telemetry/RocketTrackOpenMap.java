@@ -50,11 +50,11 @@ import com.altimeter.bdureau.bearconsole.connection.TelemetryReader;
 import com.altimeter.bdureau.bearconsole.LocationService;
 import com.altimeter.bdureau.bearconsole.LocationUtils;
 import com.altimeter.bdureau.bearconsole.R;
+import com.altimeter.bdureau.bearconsole.utils.SatelliteMap;
 import com.altimeter.bdureau.bearconsole.ShareHandler;
 
 import org.osmdroid.api.IMapController;
 import org.osmdroid.config.Configuration;
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
 import org.osmdroid.util.GeoPoint;
 import org.osmdroid.views.MapView;
 import org.osmdroid.views.overlay.Marker;
@@ -206,7 +206,8 @@ public class RocketTrackOpenMap extends BaseActivity {
         }
 
         mMap = (MapView) findViewById(R.id.mapOpenMap);
-        mMap.setTileSource(TileSourceFactory.MAPNIK);
+        // Map or satellite view (IGN in France, Esri elsewhere), attribution of the sources
+        SatelliteMap.setup(mMap, findViewById(R.id.butMapType));
         mMap.setBuiltInZoomControls(true);
         mMap.setMultiTouchControls(true);
 

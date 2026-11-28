@@ -672,4 +672,6 @@
     <string name="config_default_title">Przywróć ustawienia domyślne</string>
     <string name="app_config_default_msg">Wszystkie ustawienia aplikacji (język, jednostki, kolory wykresów, połączenie, komunikaty głosowe, mapa) zostaną zastąpione wartościami domyślnymi. Zostaną zapisane dopiero po naciśnięciu Zapisz. Kontynuować?</string>
     <string name="config_default_confirm">Przywróć</string>
+    <string name="map_view_satellite">Satelita</string>
+    <string name="map_view_plan">Mapa</string>
 </resources>

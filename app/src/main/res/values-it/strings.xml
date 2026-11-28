@@ -672,4 +672,6 @@
     <string name="config_default_title">Ripristina la configurazione predefinita</string>
     <string name="app_config_default_msg">Tutte le impostazioni dell\'applicazione (lingua, unità, colori delle curve, connessione, annunci vocali, mappa) saranno sostituite dal loro valore predefinito. Saranno memorizzate solo premendo Salva. Continuare?</string>
     <string name="config_default_confirm">Ripristina</string>
+    <string name="map_view_satellite">Satellite</string>
+    <string name="map_view_plan">Mappa</string>
 </resources>

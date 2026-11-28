@@ -672,4 +672,6 @@
     <string name="config_default_title">Restaurer la configuration par défaut</string>
     <string name="app_config_default_msg">Toutes les préférences de l\'application (langue, unités, couleurs des courbes, connexion, annonces vocales, carte) vont être remplacées par leur valeur par défaut. Elles ne seront enregistrées qu\'en appuyant sur Enregistrer. Continuer ?</string>
     <string name="config_default_confirm">Restaurer</string>
+    <string name="map_view_satellite">Satellite</string>
+    <string name="map_view_plan">Plan</string>
 </resources>

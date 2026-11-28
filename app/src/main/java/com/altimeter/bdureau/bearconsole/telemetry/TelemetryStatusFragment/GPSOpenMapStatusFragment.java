@@ -35,10 +35,10 @@ import androidx.viewpager.widget.ViewPager;
 
 import com.altimeter.bdureau.bearconsole.ConsoleApplication;
 import com.altimeter.bdureau.bearconsole.R;
+import com.altimeter.bdureau.bearconsole.utils.SatelliteMap;
 
 import org.osmdroid.api.IMapController;
 import org.osmdroid.config.Configuration;
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
 import org.osmdroid.util.GeoPoint;
 import org.osmdroid.views.MapView;
 import org.osmdroid.views.overlay.Marker;
@@ -106,7 +106,8 @@ public class GPSOpenMapStatusFragment extends Fragment {
         butShareMap = (Button) view.findViewById(R.id.butShareMap);
 
         mMap = (MapView) view.findViewById(R.id.mapOpenMapStatus);
-        mMap.setTileSource(TileSourceFactory.MAPNIK);
+        // Map or satellite view (IGN in France, Esri elsewhere), attribution of the sources
+        SatelliteMap.setup(mMap, view.findViewById(R.id.butMapType));
         mMap.setBuiltInZoomControls(true);
         mMap.setMultiTouchControls(true);
 

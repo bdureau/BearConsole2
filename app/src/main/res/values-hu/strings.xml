@@ -672,4 +672,6 @@
     <string name="config_default_title">Alapértelmezett beállítások visszaállítása</string>
     <string name="app_config_default_msg">Az alkalmazás minden beállítása (nyelv, mértékegységek, görbeszínek, kapcsolat, hangbemondás, térkép) az alapértelmezett értékre áll vissza. Csak a Mentés gombbal kerülnek tárolásra. Folytatja?</string>
     <string name="config_default_confirm">Visszaállítás</string>
+    <string name="map_view_satellite">Műhold</string>
+    <string name="map_view_plan">Térkép</string>
 </resources>

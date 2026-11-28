@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
     AltiGPS map tab with OpenStreetMap (GPSOpenMapStatusFragment): map of the rocket and phone
-    positions, with Back (first tab) and share buttons.
+    positions, with Back (first tab), share and map / satellite buttons.
 -->
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -32,4 +32,15 @@
         android:layout_alignParentRight="true"
         android:layout_gravity="end|bottom"
         app:icon="@drawable/share_30x33_trans" />
+
+    <!-- Map / satellite view (utils.SatelliteMap): IGN photographs in France, Esri elsewhere -->
+    <Button
+        android:id="@+id/butMapType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/butShareMap"
+        android:layout_alignParentRight="true"
+        android:minWidth="60dp"
+        android:textAllCaps="false"
+        android:textSize="12sp" />
 </RelativeLayout>

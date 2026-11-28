@@ -672,4 +672,6 @@
     <string name="config_default_title">Восстановить настройки по умолчанию</string>
     <string name="app_config_default_msg">Все настройки приложения (язык, единицы, цвета графиков, подключение, голосовые сообщения, карта) будут заменены значениями по умолчанию. Они будут сохранены только после нажатия «Сохранить». Продолжить?</string>
     <string name="config_default_confirm">Восстановить</string>
+    <string name="map_view_satellite">Спутник</string>
+    <string name="map_view_plan">Карта</string>
 </resources>

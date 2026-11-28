@@ -10,6 +10,7 @@ package com.altimeter.bdureau.bearconsole.Flight.FlightView;
  *  Builds the ground texture of the 3D flight view: an off-screen OpenStreetMap image of
  *  the launch field, made with the osmdroid MapSnapshot (same tiles and same disk cache as
  *  the OpenStreetMap tab, so it also works offline when the field was displayed before).
+ *  The image is the view chosen on the maps: OpenStreetMap or satellite (utils.SatelliteMap).
  *
  *  The requested square (center and half size in meters from the pad) is converted to a
  *  geographic center and a zoom level giving about SNAPSHOT_SIZE pixels for the square.
@@ -27,9 +28,10 @@ import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
 
+import com.altimeter.bdureau.bearconsole.utils.SatelliteMap;
+
 import org.osmdroid.api.IGeoPoint;
 import org.osmdroid.tileprovider.MapTileProviderBasic;
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
 import org.osmdroid.util.GeoPoint;
 import org.osmdroid.views.Projection;
 import org.osmdroid.views.drawing.MapSnapshot;
@@ -91,7 +93,9 @@ public class Flight3DMapLoader {
 
             final Projection projection = new Projection(zoom, SNAPSHOT_SIZE, SNAPSHOT_SIZE,
                     new GeoPoint(centerLat, centerLon), 0f, false, false, 0, 0);
-            tileProvider = new MapTileProviderBasic(context.getApplicationContext(), TileSourceFactory.MAPNIK);
+            // Ground image: the view chosen on the maps (OpenStreetMap or satellite)
+            tileProvider = new MapTileProviderBasic(context.getApplicationContext(),
+                    SatelliteMap.tileSource(context));
 
             // Area really covered by the image (zoom limits, rounding)
             IGeoPoint nw = projection.fromPixels(0, 0);

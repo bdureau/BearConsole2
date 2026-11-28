@@ -672,4 +672,6 @@
     <string name="config_default_title">Restaurar a configuração predefinida</string>
     <string name="app_config_default_msg">Todas as definições da aplicação (idioma, unidades, cores das curvas, ligação, anúncios de voz, mapa) serão substituídas pelo valor predefinido. Só serão guardadas ao premir Guardar. Continuar?</string>
     <string name="config_default_confirm">Restaurar</string>
+    <string name="map_view_satellite">Satélite</string>
+    <string name="map_view_plan">Mapa</string>
 </resources>

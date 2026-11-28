@@ -686,4 +686,6 @@
     <string name="config_default_title">Restore the default settings</string>
     <string name="app_config_default_msg">Every application setting (language, units, graph colors, connection, voice announcements, map) will be replaced by its default value. The values are stored only when you press Save. Continue?</string>
     <string name="config_default_confirm">Restore</string>
+    <string name="map_view_satellite">Satellite</string>
+    <string name="map_view_plan">Map</string>
 </resources>

@@ -672,4 +672,6 @@
     <string name="config_default_title">Standardeinstellungen wiederherstellen</string>
     <string name="app_config_default_msg">Alle App-Einstellungen (Sprache, Einheiten, Kurvenfarben, Verbindung, Sprachansagen, Karte) werden durch ihren Standardwert ersetzt. Sie werden erst mit Speichern gespeichert. Fortfahren?</string>
     <string name="config_default_confirm">Wiederherstellen</string>
+    <string name="map_view_satellite">Satellit</string>
+    <string name="map_view_plan">Karte</string>
 </resources>

@@ -41,12 +41,12 @@ import com.altimeter.bdureau.bearconsole.ConsoleApplication;
 import com.altimeter.bdureau.bearconsole.Flight.FlightData;
 import com.altimeter.bdureau.bearconsole.Flight.FlightViewTabActivity;
 import com.altimeter.bdureau.bearconsole.R;
+import com.altimeter.bdureau.bearconsole.utils.SatelliteMap;
 
 import org.afree.data.xy.XYSeries;
 import org.afree.data.xy.XYSeriesCollection;
 import org.osmdroid.api.IMapController;
 import org.osmdroid.config.Configuration;
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
 import org.osmdroid.util.GeoPoint;
 import org.osmdroid.views.MapView;
 import org.osmdroid.views.overlay.Polyline;
@@ -139,7 +139,8 @@ public class FlightViewOpenMapFragment extends Fragment {
         mMap = view.findViewById(R.id.mapOpenMapFlight);
 
         if (mMap != null) {
-            mMap.setTileSource(TileSourceFactory.MAPNIK);
+            // Map or satellite view (IGN in France, Esri elsewhere), attribution of the sources
+            SatelliteMap.setup(mMap, view.findViewById(R.id.butMapType));
             mMap.setBuiltInZoomControls(true);
             mMap.setMultiTouchControls(true);
             drawMap();
@@ -221,6 +222,7 @@ public class FlightViewOpenMapFragment extends Fragment {
 
         mMap.getOverlays().clear();
         mMap.getOverlays().add(polyline);
+        SatelliteMap.addAttribution(mMap);
 
         IMapController mapController = mMap.getController();
         if (mapController != null) {
