@@ -52,3 +52,7 @@ This is a work in progress project, not all Android devices might not be fully s
 
 # Important note
 The code is using custom versions of the Physicaloid and usbSerial Usb libraries in order to be able to support more Usb devices
+
+## Website
+
+Documentation and more information about my altimeters and my rocketry projects: [Bear Altimeters](https://bear.altimeter.bdureau.com/)
