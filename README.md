@@ -15,12 +15,17 @@ With 3DR module you can also do telemetry
 
 # Getting the app
 You should be able to find the app on the google store, however it will not have all the latest fonctionnalities. You can subscribe to the beta test on the store. If you want the latest one, compile the code from the provided source. Also if your device is not fully supported that might be a good idea to try to fix it and release the code. Android support so many screen sizes and devices that it is difficult to test an application on all of them.
-If you do not know how to build an Android application go to the release dirrectory, download the APK and install it on your phone.
+If you do not know how to build an Android application go to the release directory, download the APK and install it on your phone.
 <p></p>
 Alternatively you could search the Google playstore and get the app from there.  
 <p></p>
 https://play.google.com/store/apps/details?id=com.altimeter.bdureau.bearconsole
 <p></p>
+
+# Requirements
+You need Android 7.0 or above.
+
+The application is available in English, French, German, Spanish, Italian, Dutch, Polish, Portuguese, Hungarian, Russian and Turkish.
 
 # Building the code
 You will need to use Android studio (I am no longer using Eclipse for Android developement).
@@ -36,19 +41,19 @@ The following altimeters can be used with the BearConsole using a cable or bluet
 - [AltiGPS](https://github.com/bdureau/AltiGPS) (require an additionnal bluetooth module)
 - [TTGOBearAltimeter](https://github.com/bdureau/TTGOBearAltimeter)
 - [TTGOMiniBearAltimeter](https://github.com/bdureau/TTGOMiniBearAltimeter) (Firmware flashing and cable communication) 
-- [TTGOSimpleAltimter](https://github.com/bdureau/TTGOSimpleAltimeter) (Firmware flashing only)
+- [TTGOSimpleAltimeter](https://github.com/bdureau/TTGOSimpleAltimeter) (Firmware flashing only)
 - [UltimateAltimeter](https://github.com/bdureau/UltimateAltimeter) (Firmware flashing and cable communication)
   
 # Ability to flash the altimeter latest firmware
 From your Android device you can flash your altimeter with the latest firmware using an OTG cable, this will make sure that the altimeter firmware is compatible with the board you are using.
 
-Falshing works for all versions Atmega328, STM32, ESP32, ESP32S3, ESP32C3 based altimeters.
+Flashing works for all versions Atmega328, STM32, ESP32, ESP32S3, ESP32C3 based altimeters.
 
 # Getting altimeter boards
 If you need an altimeter board you can can either build it yourself using Arduino compatible hardware or contact me to get a board
 
 # Disclamer
-This is a work in progress project, not all Android devices might not be fully supported (version 6,7,8, 10 and 12 have been tested) but if you find any bugs please make sure that you do report them so that I can fix them. 
+This is a work in progress project, not all Android devices might not be fully supported (version 7, 8, 10 and 12 have been tested) but if you find any bugs please make sure that you do report them so that I can fix them. 
 
 # Important note
 The code is using custom versions of the Physicaloid and usbSerial Usb libraries in order to be able to support more Usb devices
